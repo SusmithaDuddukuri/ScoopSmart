@@ -1,0 +1,67 @@
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:center;background:var(--ink);color:#fff;border-radius:2rem;padding:2.5rem}
+.hero .ph{height:340px;border-radius:50% 50% 1.5rem 1.5rem}.hero .alt{background:#fff;color:var(--ink)}
+.band{background:#c9f0e6;border-radius:2rem;padding:.5rem 2rem 1.5rem;margin-top:2.5rem}
+@media(max-width:700px){.hero{grid-template-columns:1fr;padding:1.5rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+body { background: #fbf7f2; } header { background: #2f1b25; }
+.hero { background: #5b2340; border-radius: 1.2rem; }
+.card, .tile, .row, .auth { background: #fff; border: 1px solid #eadfd6; box-shadow: 0 2px 10px #3a174712; }
+.auth { display: grid; grid-template-columns: 1fr 1.2fr; border-radius: 1.2rem; overflow: hidden; }
+.auth aside { background: #5b2340; color: #fff; padding: 2.5rem; }
+.auth section { padding: 2rem 2.5rem; }
+.auth form { padding: 0; box-shadow: none; max-width: none; gap: .8rem; }
+.auth label { display: grid; font-weight: bold; } .auth .check { display: flex; align-items: center; font-weight: normal; }
+.auth input { margin: .25rem 0; } #error { color: #b00020; }
+.link { background: none; border: 0; color: var(--pink); font: inherit; text-decoration: underline; cursor: pointer; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 1rem; margin: 1rem 0; }
+.tile { border-radius: .8rem; padding: 1rem; } .tile strong { display: block; font-size: 1.8rem; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; border-radius: .8rem; padding: .8rem 1rem; margin-bottom: .6rem; }
+.row span { flex: 1; min-width: 200px; }
+@media (max-width: 700px) { .auth { grid-template-columns: 1fr; } }
+
+main:has(.dash) { max-width: 1400px; }
+.dash { display: grid; grid-template-columns: 220px 1fr; gap: 1.5rem; } .dash section { min-width: 0; }
+.side { display: flex; flex-direction: column; gap: .3rem; background: #2f1b25; color: #fff; border-radius: 1rem; padding: 1rem; align-self: start; }
+.side a { color: #e9d9e0; text-decoration: none; padding: .6rem .8rem; border-radius: .5rem; } .side a.on { background: var(--pink); color: #fff; }
+.side small { opacity: .7; margin-bottom: 1rem; } .side .link { color: #ffb3c7; text-align: left; padding: .6rem .8rem; }
+.scroll { overflow-x: auto; } table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { text-align: left; padding: .7rem; border-bottom: 1px solid #eadfd6; }
+.badge { font-style: normal; padding: .2rem .6rem; border-radius: 1rem; background: #ffe8b3; white-space: nowrap; } .badge.s3 { background: #c9f0d8; }
+.board { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: .8rem; } .board .tile { margin-bottom: .6rem; }
+.steps { display: flex; flex-wrap: wrap; list-style: none; padding: 0; gap: .3rem; }
+.steps li { flex: 1; border-top: 6px solid #eadfd6; padding-top: .4rem; min-width: 90px; } .steps li.done { border-color: var(--pink); font-weight: bold; }
+meter { width: 100%; }
+dialog { border: 0; border-radius: 1.2rem; width: min(420px, 92vw); padding: 1.2rem; } dialog::backdrop { background: #2f1b25aa; }
+@media (max-width: 700px) { .dash { grid-template-columns: 1fr; } }
+
+.auth aside { padding: 1.5rem; } .auth aside .ph { height: 320px; }
+.ph::before { content: "🍨"; position: absolute; inset: 0; display: grid; place-items: center; font-size: 5rem; }
+progress { width: 100%; height: 14px; accent-color: var(--pink); }
+
+main, main:has(.dash) { max-width: none; width: 100%; padding: 1.5rem clamp(1rem, 3vw, 3rem); }
+.grid { grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr)); }
+.ph::before { content: "Photo loading"; font-size: 1rem; color: #7a5a68; }
+.auth { min-height: 78vh; grid-template-columns: 1.3fr 1fr; box-shadow: 0 20px 50px #3a174726; }
+.auth aside { position: relative; padding: 2rem; display: flex; flex-direction: column; justify-content: flex-end; }
+.auth aside .ph { position: absolute; inset: 0; height: 100%; border-radius: 0; }
+.auth aside .ph::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 40%, #2f1b25ee); }
+.auth aside h2, .auth aside p { position: relative; margin: .2rem 0; }
+.auth section { align-self: center; justify-self: center; width: min(100%, 440px); }
+.auth input, #order input, #order textarea { width: 100%; padding: .85rem 1rem; border: 2px solid #eadfd6; border-radius: .8rem; }
+.checkout { display: grid; grid-template-columns: 1.6fr 1fr; gap: 1.5rem; align-items: start; }
+.line { display: grid; grid-template-columns: 90px 1fr auto 80px; gap: 1rem; align-items: center; padding: .8rem 0; border-bottom: 1px solid #eadfd6; }
+.line .ph { height: 80px; }
+.stepper { display: flex; align-items: center; gap: .8rem; border: 2px solid #eadfd6; border-radius: 2rem; padding: .2rem; }
+.stepper button { width: 32px; height: 32px; border: 0; border-radius: 50%; background: var(--pink); color: #fff; cursor: pointer; }
+#order { max-width: none; gap: .8rem; } #order label { display: grid; gap: .3rem; font-weight: bold; }
+.total { display: flex; justify-content: space-between; font-size: 1.4rem; margin: 0; }
+.empty { text-align: center; padding: 4rem 0; }
+.finder { text-align: center; background: linear-gradient(135deg, #5b2340, #d6246e); color: #fff; border-radius: 1.5rem; padding: 2rem 1rem; }
+.moods { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
+.moods button { display: grid; gap: .5rem; width: 150px; padding: 1.2rem; border: 3px solid transparent; border-radius: 1.2rem; background: #fff; color: var(--ink); font: inherit; font-weight: bold; text-transform: capitalize; cursor: pointer; transition: transform .2s; }
+.moods button:hover, .moods button.on { transform: translateY(-4px); border-color: #ffc857; } .moods span { font-size: 2.8rem; }
+button.avatar { border: 0; color: #fff; cursor: pointer; }
+#panel h3 { margin: .8rem 0 0; } #panel .unread { border-left: 4px solid var(--pink); padding-left: .5rem; }
+dialog { padding: 0; } .sheet { padding: 1.2rem; }
+@media (max-width: 800px) { .auth, .checkout { grid-template-columns: 1fr; } .auth aside { min-height: 220px; } .line { grid-template-columns: 70px 1fr auto; } }

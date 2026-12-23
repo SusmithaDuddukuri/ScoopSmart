@@ -1,0 +1,5 @@
+:root{--bg:#fff5f8;--ink:#3a1747;--pink:#d6246e}
+body{font-family:Nunito,"Trebuchet MS",sans-serif;background:linear-gradient(180deg,#ffe3ee,#fff5f8 30%,#e7f8f4) fixed}
+h1,h2,h3,.logo{font-family:"Baloo 2","Trebuchet MS",sans-serif}h2{font-size:2rem;margin:2.5rem 0 .5rem}
+header{position:sticky;top:0;z-index:5;box-shadow:0 4px 18px #3a174744}.logo{font-size:1.4rem}main{max-width:1100px}
+footer{background:var(--ink);color:#fff;padding:2rem}footer a{color:#ffc4dc}
