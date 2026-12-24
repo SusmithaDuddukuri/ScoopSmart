@@ -40,3 +40,12 @@ Menu search and filters, mood-based suggestions, cart, BCrypt sign-in, profile, 
 Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
+
+## ScoopSmart Feature Module 33 - Add delivery proof records
+
+- **Module:** `feature-modules/scoopsmart40/delivery-proof-register.js`
+- **Purpose:** Maintain delivery confirmation details and recipient acknowledgements.
+- **Required fields:** orderId, deliveryPersonId, deliveredAt, recipientName, proofReference
+- **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
+
+This module is independently maintained and can be integrated into the relevant application workflow.
