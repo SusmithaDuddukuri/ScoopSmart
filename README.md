@@ -40,3 +40,12 @@ Menu search and filters, mood-based suggestions, cart, BCrypt sign-in, profile, 
 Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
+
+## ScoopSmart Feature Module 4 - Add topping customization
+
+- **Module:** `feature-modules/scoopsmart40/topping-customization-manager.js`
+- **Purpose:** Manage optional toppings and their additional charges.
+- **Required fields:** toppingName, price, available, category
+- **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
+
+This module is independently maintained and can be integrated into the relevant application workflow.
