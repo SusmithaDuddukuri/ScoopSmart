@@ -41,6 +41,11 @@ Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
 
+## ScoopSmart Feature Module 7 - Add seasonal flavour scheduling
+
+- **Module:** `feature-modules/scoopsmart40/seasonal-flavour-scheduler.js`
+- **Purpose:** Schedule limited-time flavours with activation and expiry dates.
+- **Required fields:** flavourId, startDate, endDate, seasonName, active
 ## ScoopSmart Feature Module 8 - Add product review moderation
 
 - **Module:** `feature-modules/scoopsmart40/product-review-moderator.js`
