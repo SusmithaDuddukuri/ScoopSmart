@@ -40,3 +40,12 @@ Menu search and filters, mood-based suggestions, cart, BCrypt sign-in, profile, 
 Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
+
+## ScoopSmart Feature Module 28 - Add order cancellation management
+
+- **Module:** `feature-modules/scoopsmart40/order-cancellation-manager.js`
+- **Purpose:** Record cancellation requests, reasons, and approval outcomes.
+- **Required fields:** orderId, requestedBy, reason, requestedAt, cancellationStatus
+- **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
+
+This module is independently maintained and can be integrated into the relevant application workflow.
