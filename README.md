@@ -41,6 +41,11 @@ Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
 
+## ScoopSmart Feature Module 10 - Add combo offer management
+
+- **Module:** `feature-modules/scoopsmart40/combo-offer-manager.js`
+- **Purpose:** Configure dessert combos with bundled products and discounted pricing.
+- **Required fields:** offerName, productIds, discountPercentage, startDate, endDate
 ## ScoopSmart Feature Module 11 - Add inventory batch tracking
 
 - **Module:** `feature-modules/scoopsmart40/stock-batch-tracker.js`
