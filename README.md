@@ -40,3 +40,12 @@ Menu search and filters, mood-based suggestions, cart, BCrypt sign-in, profile, 
 Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
+
+## ScoopSmart Feature Module 23 - Add customer address book
+
+- **Module:** `feature-modules/scoopsmart40/customer-address-book.js`
+- **Purpose:** Store delivery addresses and preferred address information.
+- **Required fields:** customerId, label, addressLine, city, postalCode, isDefault
+- **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
+
+This module is independently maintained and can be integrated into the relevant application workflow.
