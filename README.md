@@ -40,3 +40,12 @@ Menu search and filters, mood-based suggestions, cart, BCrypt sign-in, profile, 
 Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
+
+## ScoopSmart Feature Module 16 - Add supplier directory
+
+- **Module:** `feature-modules/scoopsmart40/supplier-directory.js`
+- **Purpose:** Maintain supplier contact information and supplied inventory categories.
+- **Required fields:** supplierName, contactPerson, email, phone, suppliedCategories
+- **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
+
+This module is independently maintained and can be integrated into the relevant application workflow.
