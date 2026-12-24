@@ -40,3 +40,12 @@ Menu search and filters, mood-based suggestions, cart, BCrypt sign-in, profile, 
 Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
+
+## ScoopSmart Feature Module 1 - Add flavour catalog management
+
+- **Module:** `feature-modules/scoopsmart40/flavour-catalog-manager.js`
+- **Purpose:** Maintain ice-cream flavours with descriptions, categories, availability, and pricing.
+- **Required fields:** flavourName, category, price, availability, description
+- **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
+
+This module is independently maintained and can be integrated into the relevant application workflow.
