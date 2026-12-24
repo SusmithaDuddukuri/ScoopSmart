@@ -41,6 +41,11 @@ Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
 
+## ScoopSmart Feature Module 4 - Add topping customization
+
+- **Module:** `feature-modules/scoopsmart40/topping-customization-manager.js`
+- **Purpose:** Manage optional toppings and their additional charges.
+- **Required fields:** toppingName, price, available, category
 ## ScoopSmart Feature Module 5 - Add cone and cup size selection
 
 - **Module:** `feature-modules/scoopsmart40/cone-size-selector.js`
