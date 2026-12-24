@@ -40,3 +40,12 @@ Menu search and filters, mood-based suggestions, cart, BCrypt sign-in, profile, 
 Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
+
+## ScoopSmart Feature Module 5 - Add cone and cup size selection
+
+- **Module:** `feature-modules/scoopsmart40/cone-size-selector.js`
+- **Purpose:** Maintain serving sizes and associated price adjustments.
+- **Required fields:** sizeName, servingCapacity, priceAdjustment, available
+- **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
+
+This module is independently maintained and can be integrated into the relevant application workflow.
