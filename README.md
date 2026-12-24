@@ -40,3 +40,12 @@ Menu search and filters, mood-based suggestions, cart, BCrypt sign-in, profile, 
 Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
+
+## ScoopSmart Feature Module 30 - Add payment reconciliation
+
+- **Module:** `feature-modules/scoopsmart40/payment-reconciliation-log.js`
+- **Purpose:** Compare order payment records with payment confirmations.
+- **Required fields:** orderId, paymentReference, expectedAmount, receivedAmount, reconciliationStatus
+- **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
+
+This module is independently maintained and can be integrated into the relevant application workflow.
