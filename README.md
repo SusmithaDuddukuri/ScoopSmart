@@ -46,6 +46,16 @@ Photos come from Wikimedia Commons; each preview links to its source.
 - **Module:** `feature-modules/scoopsmart40/stock-reorder-planner.js`
 - **Purpose:** Create reorder records when product or ingredient stock falls below thresholds.
 - **Required fields:** itemId, currentStock, reorderLevel, reorderQuantity, supplierId
+## ScoopSmart Feature Module 14 - Add stock wastage register
+
+- **Module:** `feature-modules/scoopsmart40/stock-wastage-register.js`
+- **Purpose:** Record spoiled, damaged, or expired inventory and associated losses.
+- **Required fields:** itemId, quantity, wastageReason, recordedDate, estimatedLoss
+## ScoopSmart Feature Module 15 - Add freezer temperature logging
+
+- **Module:** `feature-modules/scoopsmart40/freezer-temperature-log.js`
+- **Purpose:** Maintain freezer temperature readings and compliance observations.
+- **Required fields:** freezerId, temperature, recordedAt, acceptableRange, remarks
 - **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
 
 This module is independently maintained and can be integrated into the relevant application workflow.
