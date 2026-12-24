@@ -40,3 +40,12 @@ Menu search and filters, mood-based suggestions, cart, BCrypt sign-in, profile, 
 Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
+
+## ScoopSmart Feature Module 7 - Add seasonal flavour scheduling
+
+- **Module:** `feature-modules/scoopsmart40/seasonal-flavour-scheduler.js`
+- **Purpose:** Schedule limited-time flavours with activation and expiry dates.
+- **Required fields:** flavourId, startDate, endDate, seasonName, active
+- **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
+
+This module is independently maintained and can be integrated into the relevant application workflow.
