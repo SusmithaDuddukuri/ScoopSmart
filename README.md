@@ -41,6 +41,11 @@ Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
 
+## ScoopSmart Feature Module 8 - Add product review moderation
+
+- **Module:** `feature-modules/scoopsmart40/product-review-moderator.js`
+- **Purpose:** Track customer reviews and moderation decisions.
+- **Required fields:** reviewId, productId, rating, status, moderatorId
 ## ScoopSmart Feature Module 9 - Add product recommendation rules
 
 - **Module:** `feature-modules/scoopsmart40/product-recommendation-rules.js`
