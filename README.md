@@ -40,3 +40,12 @@ Menu search and filters, mood-based suggestions, cart, BCrypt sign-in, profile, 
 Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
+
+## ScoopSmart Feature Module 11 - Add inventory batch tracking
+
+- **Module:** `feature-modules/scoopsmart40/stock-batch-tracker.js`
+- **Purpose:** Track stock batches, quantities, received dates, and batch references.
+- **Required fields:** productId, batchNumber, quantity, receivedDate, expiryDate
+- **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
+
+This module is independently maintained and can be integrated into the relevant application workflow.
