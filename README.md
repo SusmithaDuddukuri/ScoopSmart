@@ -40,3 +40,12 @@ Menu search and filters, mood-based suggestions, cart, BCrypt sign-in, profile, 
 Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
+
+## ScoopSmart Feature Module 9 - Add product recommendation rules
+
+- **Module:** `feature-modules/scoopsmart40/product-recommendation-rules.js`
+- **Purpose:** Store rules for recommending flavours based on customer preferences.
+- **Required fields:** customerId, preferredCategory, preferredFlavours, recommendationLimit
+- **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
+
+This module is independently maintained and can be integrated into the relevant application workflow.
