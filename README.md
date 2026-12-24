@@ -41,6 +41,11 @@ Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
 
+## ScoopSmart Feature Module 3 - Add allergen information management
+
+- **Module:** `feature-modules/scoopsmart40/allergen-information-manager.js`
+- **Purpose:** Record allergen information and dietary warnings for products.
+- **Required fields:** productId, allergenName, severity, displayWarning
 ## ScoopSmart Feature Module 4 - Add topping customization
 
 - **Module:** `feature-modules/scoopsmart40/topping-customization-manager.js`
