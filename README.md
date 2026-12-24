@@ -41,6 +41,11 @@ Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
 
+## ScoopSmart Feature Module 14 - Add stock wastage register
+
+- **Module:** `feature-modules/scoopsmart40/stock-wastage-register.js`
+- **Purpose:** Record spoiled, damaged, or expired inventory and associated losses.
+- **Required fields:** itemId, quantity, wastageReason, recordedDate, estimatedLoss
 ## ScoopSmart Feature Module 15 - Add freezer temperature logging
 
 - **Module:** `feature-modules/scoopsmart40/freezer-temperature-log.js`
