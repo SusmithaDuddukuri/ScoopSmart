@@ -41,6 +41,11 @@ Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
 
+## ScoopSmart Feature Module 2 - Add flavour ingredient registry
+
+- **Module:** `feature-modules/scoopsmart40/flavour-ingredient-registry.js`
+- **Purpose:** Track ingredient details and quantities associated with each ice-cream flavour.
+- **Required fields:** flavourId, ingredientName, quantity, unit, isOptional
 ## ScoopSmart Feature Module 3 - Add allergen information management
 
 - **Module:** `feature-modules/scoopsmart40/allergen-information-manager.js`
