@@ -41,6 +41,11 @@ Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
 
+## ScoopSmart Feature Module 12 - Add ingredient stock monitoring
+
+- **Module:** `feature-modules/scoopsmart40/ingredient-stock-monitor.js`
+- **Purpose:** Monitor ingredient stock and minimum quantity thresholds.
+- **Required fields:** ingredientName, availableQuantity, minimumQuantity, unit
 ## ScoopSmart Feature Module 13 - Add inventory reorder planning
 
 - **Module:** `feature-modules/scoopsmart40/stock-reorder-planner.js`
