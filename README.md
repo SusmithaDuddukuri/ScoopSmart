@@ -40,3 +40,12 @@ Menu search and filters, mood-based suggestions, cart, BCrypt sign-in, profile, 
 Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
+
+## ScoopSmart Feature Module 21 - Add seller store-hour management
+
+- **Module:** `feature-modules/scoopsmart40/seller-store-hours.js`
+- **Purpose:** Maintain seller operating hours and temporary closures.
+- **Required fields:** sellerId, dayOfWeek, openingTime, closingTime, isClosed
+- **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
+
+This module is independently maintained and can be integrated into the relevant application workflow.
