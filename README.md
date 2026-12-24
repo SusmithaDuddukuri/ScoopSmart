@@ -40,3 +40,12 @@ Menu search and filters, mood-based suggestions, cart, BCrypt sign-in, profile, 
 Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
+
+## ScoopSmart Feature Module 20 - Add seller product approval workflow
+
+- **Module:** `feature-modules/scoopsmart40/seller-product-approval.js`
+- **Purpose:** Track product submissions and administrator approval decisions.
+- **Required fields:** sellerId, productId, submittedAt, reviewStatus, reviewerId
+- **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
+
+This module is independently maintained and can be integrated into the relevant application workflow.
