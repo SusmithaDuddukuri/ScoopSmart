@@ -40,3 +40,12 @@ Menu search and filters, mood-based suggestions, cart, BCrypt sign-in, profile, 
 Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
+
+## ScoopSmart Feature Module 6 - Add custom dessert builder
+
+- **Module:** `feature-modules/scoopsmart40/custom-dessert-builder.js`
+- **Purpose:** Create customized desserts from selectable flavours, toppings, and serving sizes.
+- **Required fields:** customerId, flavourIds, toppingIds, servingSize, totalPrice
+- **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
+
+This module is independently maintained and can be integrated into the relevant application workflow.
