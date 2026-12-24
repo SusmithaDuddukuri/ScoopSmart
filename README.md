@@ -41,6 +41,11 @@ Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
 
+## ScoopSmart Feature Module 5 - Add cone and cup size selection
+
+- **Module:** `feature-modules/scoopsmart40/cone-size-selector.js`
+- **Purpose:** Maintain serving sizes and associated price adjustments.
+- **Required fields:** sizeName, servingCapacity, priceAdjustment, available
 ## ScoopSmart Feature Module 6 - Add custom dessert builder
 
 - **Module:** `feature-modules/scoopsmart40/custom-dessert-builder.js`
