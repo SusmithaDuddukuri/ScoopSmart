@@ -41,6 +41,11 @@ Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
 
+## ScoopSmart Feature Module 1 - Add flavour catalog management
+
+- **Module:** `feature-modules/scoopsmart40/flavour-catalog-manager.js`
+- **Purpose:** Maintain ice-cream flavours with descriptions, categories, availability, and pricing.
+- **Required fields:** flavourName, category, price, availability, description
 ## ScoopSmart Feature Module 2 - Add flavour ingredient registry
 
 - **Module:** `feature-modules/scoopsmart40/flavour-ingredient-registry.js`
