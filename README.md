@@ -40,3 +40,12 @@ Menu search and filters, mood-based suggestions, cart, BCrypt sign-in, profile, 
 Set `app.demo-accounts=false` and use an empty database before real use.
 
 Photos come from Wikimedia Commons; each preview links to its source.
+
+## ScoopSmart Feature Module 14 - Add stock wastage register
+
+- **Module:** `feature-modules/scoopsmart40/stock-wastage-register.js`
+- **Purpose:** Record spoiled, damaged, or expired inventory and associated losses.
+- **Required fields:** itemId, quantity, wastageReason, recordedDate, estimatedLoss
+- **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
+
+This module is independently maintained and can be integrated into the relevant application workflow.
