@@ -119,3 +119,11 @@ Photos come from Wikimedia Commons; each preview links to its source.
 - **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
 
 This module is independently maintained and can be integrated into the relevant application workflow.
+
+### Add gift card ledger
+
+Track gift card issuance, balances, redemptions, and adjustments.
+
+- Module: `feature-modules/scoopsmart30b/gift-card-ledger.js`
+- Export: `GiftCardLedger`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
