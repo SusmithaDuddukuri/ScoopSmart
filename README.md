@@ -119,3 +119,11 @@ Photos come from Wikimedia Commons; each preview links to its source.
 - **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
 
 This module is independently maintained and can be integrated into the relevant application workflow.
+
+### Add supplier invoice matching
+
+Match supplier invoice records against purchase and receiving records.
+
+- Module: `feature-modules/scoopsmart30b/supplier-invoice-matching.js`
+- Export: `SupplierInvoiceMatching`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
