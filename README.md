@@ -119,3 +119,11 @@ Photos come from Wikimedia Commons; each preview links to its source.
 - **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
 
 This module is independently maintained and can be integrated into the relevant application workflow.
+
+### Add flavour tasting notes
+
+Record flavour tasting profiles, customer feedback, and tasting observations.
+
+- Module: `feature-modules/scoopsmart30b/flavour-tasting-notes.js`
+- Export: `FlavourTastingNotes`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
