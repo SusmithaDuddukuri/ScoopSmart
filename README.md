@@ -119,3 +119,11 @@ Photos come from Wikimedia Commons; each preview links to its source.
 - **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
 
 This module is independently maintained and can be integrated into the relevant application workflow.
+
+### Add order split manager
+
+Organize orders into separate fulfilment groups and track their progress.
+
+- Module: `feature-modules/scoopsmart30b/order-split-manager.js`
+- Export: `OrderSplitManager`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
