@@ -119,3 +119,11 @@ Photos come from Wikimedia Commons; each preview links to its source.
 - **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
 
 This module is independently maintained and can be integrated into the relevant application workflow.
+
+### Add supplier lead-time tracker
+
+Track supplier delivery lead times and historical fulfilment performance.
+
+- Module: `feature-modules/scoopsmart30b/supplier-lead-time-tracker.js`
+- Export: `SupplierLeadTimeTracker`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
