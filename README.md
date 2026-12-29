@@ -119,3 +119,11 @@ Photos come from Wikimedia Commons; each preview links to its source.
 - **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
 
 This module is independently maintained and can be integrated into the relevant application workflow.
+
+### Add expiry alert rules
+
+Manage configurable expiry thresholds and stock alert records.
+
+- Module: `feature-modules/scoopsmart30b/expiry-alert-rules.js`
+- Export: `ExpiryAlertRules`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
