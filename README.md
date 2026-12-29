@@ -119,3 +119,11 @@ Photos come from Wikimedia Commons; each preview links to its source.
 - **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
 
 This module is independently maintained and can be integrated into the relevant application workflow.
+
+### Add nutrition facts manager
+
+Maintain nutritional information for dessert products and serving sizes.
+
+- Module: `feature-modules/scoopsmart30b/nutrition-facts-manager.js`
+- Export: `NutritionFactsManager`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
