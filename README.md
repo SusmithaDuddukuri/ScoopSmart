@@ -119,3 +119,11 @@ Photos come from Wikimedia Commons; each preview links to its source.
 - **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
 
 This module is independently maintained and can be integrated into the relevant application workflow.
+
+### Add ingredient substitution rules
+
+Manage approved ingredient substitutions and their usage conditions.
+
+- Module: `feature-modules/scoopsmart30b/ingredient-substitution-rules.js`
+- Export: `IngredientSubstitutionRules`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
