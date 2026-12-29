@@ -119,3 +119,11 @@ Photos come from Wikimedia Commons; each preview links to its source.
 - **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
 
 This module is independently maintained and can be integrated into the relevant application workflow.
+
+### Add refund eligibility rules
+
+Maintain configurable refund eligibility conditions and decision records.
+
+- Module: `feature-modules/scoopsmart30b/refund-eligibility-rules.js`
+- Export: `RefundEligibilityRules`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
