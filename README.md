@@ -119,3 +119,11 @@ Photos come from Wikimedia Commons; each preview links to its source.
 - **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
 
 This module is independently maintained and can be integrated into the relevant application workflow.
+
+### Add menu rotation planner
+
+Schedule rotating dessert menus and maintain upcoming menu periods.
+
+- Module: `feature-modules/scoopsmart30b/menu-rotation-planner.js`
+- Export: `MenuRotationPlanner`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
