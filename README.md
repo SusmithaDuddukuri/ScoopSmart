@@ -119,3 +119,11 @@ Photos come from Wikimedia Commons; each preview links to its source.
 - **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
 
 This module is independently maintained and can be integrated into the relevant application workflow.
+
+### Add dietary preference matcher
+
+Match customer dietary preferences against available dessert products.
+
+- Module: `feature-modules/scoopsmart30b/dietary-preference-matcher.js`
+- Export: `DietaryPreferenceMatcher`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
