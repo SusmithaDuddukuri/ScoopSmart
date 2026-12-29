@@ -119,3 +119,11 @@ Photos come from Wikimedia Commons; each preview links to its source.
 - **Exports:** `createRecord`, `validateRecord`, `calculatePercentage`, and `FEATURE_INFO`.
 
 This module is independently maintained and can be integrated into the relevant application workflow.
+
+### Add pickup slot scheduler
+
+Manage customer pickup slots, capacity, and reservation status.
+
+- Module: `feature-modules/scoopsmart30b/pickup-slot-scheduler.js`
+- Export: `PickupSlotScheduler`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
